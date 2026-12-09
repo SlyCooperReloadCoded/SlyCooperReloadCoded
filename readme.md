@@ -20,7 +20,15 @@ Man, do I like me some Legos.
 
 **My current projects:**
 
-Probably something Sly Cooper modding-related. You can check out my SlyMods wiki page here, which contains a summary of my work, as well as a bunch of obscure documentation:
+Documenting Bizarre Creations' Treasure Planet game for PlayStation 2, as well as its various prerelease builds:
+
+https://tcrf.net/Disney%27s_Treasure_Planet_(PlayStation_2)
+
+I'm also working on redoing my True 100% Playthrough of Sly 3 now that Mega Jump is possible to get without external software:
+
+https://www.youtube.com/playlist?list=PLYyHg3_3RXPU
+
+Otherwise, I assume I would be doing something Sly Cooper modding-related. You can check out my SlyMods wiki page here, which contains a summary of my work, as well as a bunch of obscure documentation:
 
 https://slymods.info/wiki/User:SlyCooperReloadCoded
 
