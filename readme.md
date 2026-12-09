@@ -48,10 +48,9 @@ https://slymods.info/wiki/User:SlyCooperReloadCoded
 - Debug-enabled builds of Star Wars: Rogue Squadron 2 and 3 (plus the cancelled Wii remake build that was shown off by IGN)
 - Crimson Skies: High Road to Revenge E3 build (Catalina/Casino levels must be present)
 - Toxic Grind early trailer build, the one with Cave Dwellings, Coliseum, and possibly the test levels
-- Debug-enabled Dave Mirra Freestyle BMX 3 build (eventually became BMX XXX)
+- Debug-enabled Dave Mirra Freestyle BMX 3 console build (eventually became BMX XXX)
 - Just Cause 2 early PS3 prototypes (5+ months before release or older)
 - Debug-enabled/early Harry Potter and the Chamber of Secrets GameCube build(s)
 - Watch Dogs 2 E3 build with Hollow Pundits operation present
 - Watch Dogs Legion E3 build with Ian/Naomi storyline present
 - The contents of PlayStation Home's CDN the day before shutdown
-- Pitfall: The Lost Expedition early builds (debug-enabled/pogostilt present)
