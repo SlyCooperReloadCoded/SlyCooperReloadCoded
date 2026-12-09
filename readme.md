@@ -4,7 +4,7 @@ I'm SlyCooperReloadCoded, a 29-year-old game reverse-engineer and preservationis
 
 **The word:**
 
-"Game modding, to some, is an art form. You just need some form... and some art."
+Man, do I like me some Legos.
 
 **My accomplishments:**
 
@@ -26,7 +26,9 @@ https://slymods.info/wiki/User:SlyCooperReloadCoded
 
 **My dream game software leaks:**
 
-- [Jonny Moseley Mad Trix IGN beta build](https://gist.github.com/SlyCooperReloadCoded/c4a69e62c14dddeeb8c59e27b43c89ca) and/or full retail source code
+- [Jonny Moseley Mad Trix IGN beta build](https://gist.github.com/SlyCooperReloadCoded/c4a69e62c14dddeeb8c59e27b43c89ca)
+- Jonny Moseley Mad Trix final release's full source code
+- Bizarre Creations' Treasure Planet PC debug build (PlayStation 2-exclusive, but was developed on PC)
 - Rolling GameCube build (assuming it exists, it would go by its original name of "SK8")
 - Fully unstripped, debug-enabled Sly 2/3 builds with full debug symbols and linker maps
 - SSX (2000) early build with Ramstein Blitzschlag and Big Air Dome tracks present
